@@ -1,2 +1,4 @@
-# effective-winner
-Project 2 of 2026 spring semester 
+# My First Submission 
+git init;
+git add;
+git commit -m "Initial commit"
